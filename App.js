@@ -1,6 +1,11 @@
-import WelcomeScreen from "./app/screen/WelcomeScreen";
-import ViewImageScreen from "./app/screen/ViewImageScreen";
+import MessagesScreen from "./app/screen/MessagesScreen";
+
+import { GestureHandlerRootView } from 'react-native-gesture-handler';
 
 export default function App() {
-  return <ViewImageScreen />;
+  return (
+    <GestureHandlerRootView style={{ flex: 1 }}>
+      <MessagesScreen />
+    </GestureHandlerRootView>
+  );
 }
